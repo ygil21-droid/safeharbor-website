@@ -32,6 +32,7 @@ a:hover { color: inherit; }
 .badge-development { background: rgba(107,159,212,0.18); color: #2762A0; }
 .badge-contract    { background: rgba(150,150,170,0.15); color: #60607A; }
 .badge-sold        { background: rgba(130,130,140,0.13); color: #6B6B78; }
+.badge-hotel       { background: rgba(27,58,107,0.12); color: #1B3A6B; }
 
 /* left accent per status */
 .acc-refinanced  { border-left: 4px solid #4CAF82; }
@@ -40,6 +41,7 @@ a:hover { color: inherit; }
 .acc-development { border-left: 4px solid #6B9FD4; }
 .acc-contract    { border-left: 4px solid rgba(150,150,170,0.4); }
 .acc-sold        { border-left: 4px solid #9E9EA8; }
+.acc-hotel       { border-left: 4px solid #1B3A6B; }
 
 /* photo placeholder */
 .ph {
@@ -333,9 +335,9 @@ a:hover { color: inherit; }
             <span class="dot" style="width:7px;height:7px;border-radius:50%;background:#F2C849;flex-shrink:0;"></span>
             Stabilized
           </button>
-          <button class="filter-btn" data-filter="refinanced" style="color:#2B7A5C;" onclick="setFilter('refinanced',this)">
-            <span class="dot" style="width:7px;height:7px;border-radius:50%;background:#4CAF82;flex-shrink:0;"></span>
-            Refinanced
+          <button class="filter-btn" data-filter="hotel" style="color:#1B3A6B;" onclick="setFilter('hotel',this)">
+            <span class="dot" style="width:7px;height:7px;border-radius:50%;background:#1B3A6B;flex-shrink:0;"></span>
+            Operating Hotel
           </button>
           <button class="filter-btn" data-filter="sold" style="color:#6B6B78;" onclick="setFilter('sold',this)">
             <span class="dot" style="width:7px;height:7px;border-radius:50%;background:#9E9EA8;flex-shrink:0;"></span>
@@ -353,24 +355,24 @@ a:hover { color: inherit; }
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px;">
 
           <!-- Groton CT -->
-          <div class="prop-card acc-refinanced prop-item" data-status="refinanced stabilized" onclick="openProperty('groton')" style="cursor:pointer;">
+          <div class="prop-card acc-stabilized prop-item" data-status="stabilized" onclick="openProperty('groton')" style="cursor:pointer;">
             <div style="height:130px;overflow:hidden;">
               <img alt="Groton property interior" src="logos/groton-interior.jpg" style="width:100%;height:100%;object-fit:cover;display:block;">
             </div>
             <div style="padding:12px 14px 14px;">
-              <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;"><div style="font-family:'Libre Baskerville',serif;font-size:15px;font-weight:400;color:#1B3A6B;">Groton, CT</div><div style="display:flex;gap:4px;"><span class="badge badge-stabilized">Stabilized</span><span class="badge badge-refinanced">Refinanced</span></div></div>
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;"><div style="font-family:'Libre Baskerville',serif;font-size:15px;font-weight:400;color:#1B3A6B;">Groton, CT</div><span class="badge badge-stabilized">Stabilized</span></div>
               <div style="font-family:'Barlow Condensed',sans-serif;font-size:9px;color:#AAA;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:8px;">112 Units</div>
               <p style="font-size:11px;color:#5A5A5A;line-height:1.55;">Extended-stay hotel converted into 112 apartments. Located in a major defense and pharmaceutical workforce corridor. Stabilized and refinanced ahead of schedule.</p>
             </div>
           </div>
 
           <!-- Warwick RI -->
-          <div class="prop-card acc-refinanced prop-item" data-status="refinanced stabilized" onclick="openProperty('warwick')" style="cursor:pointer;">
+          <div class="prop-card acc-stabilized prop-item" data-status="stabilized" onclick="openProperty('warwick')" style="cursor:pointer;">
             <div style="height:130px;overflow:hidden;">
               <img alt="Bordeaux property interior" src="logos/bordeaux-interior.jpg" style="width:100%;height:100%;object-fit:cover;display:block;">
             </div>
             <div style="padding:12px 14px 14px;">
-              <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;"><div style="font-family:'Libre Baskerville',serif;font-size:15px;font-weight:400;color:#1B3A6B;">Warwick, RI</div><div style="display:flex;gap:4px;"><span class="badge badge-stabilized">Stabilized</span><span class="badge badge-refinanced">Refinanced</span></div></div>
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;"><div style="font-family:'Libre Baskerville',serif;font-size:15px;font-weight:400;color:#1B3A6B;">Warwick, RI</div><span class="badge badge-stabilized">Stabilized</span></div>
               <div style="font-family:'Barlow Condensed',sans-serif;font-size:9px;color:#AAA;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:8px;">190 Units</div>
               <p style="font-size:11px;color:#5A5A5A;line-height:1.55;">Former Sheraton converted into 190 apartments with indoor pool, co-working space, fitness center, and onsite restaurant.</p>
             </div>
@@ -379,12 +381,32 @@ a:hover { color: inherit; }
 
 
           <!-- Detroit MI -->
-          <div class="prop-card acc-refinanced prop-item" data-status="refinanced stabilized" onclick="openProperty('detroit')" style="cursor:pointer;">
+          <div class="prop-card acc-stabilized prop-item" data-status="stabilized" onclick="openProperty('detroit')" style="cursor:pointer;">
             <div style="height:130px;overflow:hidden;"><img alt="Detroit property" src="logos/detroit.jpg" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
             <div style="padding:12px 14px 14px;">
-              <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;"><div style="font-family:'Libre Baskerville',serif;font-size:15px;font-weight:400;color:#1B3A6B;">Detroit, MI</div><div style="display:flex;gap:4px;"><span class="badge badge-stabilized">Stabilized</span><span class="badge badge-refinanced">Refinanced</span></div></div>
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;"><div style="font-family:'Libre Baskerville',serif;font-size:15px;font-weight:400;color:#1B3A6B;">Detroit, MI</div><span class="badge badge-stabilized">Stabilized</span></div>
               <div style="font-family:'Barlow Condensed',sans-serif;font-size:9px;color:#AAA;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:8px;">128 Units</div>
               <p style="font-size:11px;color:#5A5A5A;line-height:1.55;">128-unit loft-style community with oversized studios, one-bedrooms, and duplex two-bedrooms. Pool, clubhouse, fitness center, and sports court.</p>
+            </div>
+          </div>
+
+          <!-- Fayetteville I NC (Bordeaux) -->
+          <div class="prop-card acc-stabilized prop-item" data-status="stabilized" onclick="openProperty('bordeaux')" style="cursor:pointer;">
+            <div style="height:130px;overflow:hidden;"><img alt="Bordeaux property" src="logos/bordeaux.jpg" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
+            <div style="padding:12px 14px 14px;">
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;"><div style="font-family:'Libre Baskerville',serif;font-size:15px;font-weight:400;color:#1B3A6B;">Bordeaux, NC</div><span class="badge badge-stabilized">Stabilized</span></div>
+              <div style="font-family:'Barlow Condensed',sans-serif;font-size:9px;color:#AAA;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:8px;">255 Units</div>
+              <p style="font-size:11px;color:#5A5A5A;line-height:1.55;">Former 298-room Ramada Plaza converted into 255 apartments near Fort Liberty, the largest U.S. military base. Pool, clubhouse, and onsite restaurant.</p>
+            </div>
+          </div>
+
+          <!-- Cedar Creek NC -->
+          <div class="prop-card acc-stabilized prop-item" data-status="stabilized" onclick="openProperty('cedarcreek')" style="cursor:pointer;">
+            <div style="height:130px;overflow:hidden;"><img alt="Cedar Creek property" src="logos/cedarcreek.jpg" style="width:100%;height:100%;object-fit:cover;display:block;object-position:center bottom;"></div>
+            <div style="padding:12px 14px 14px;">
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;"><div style="font-family:'Libre Baskerville',serif;font-size:14px;font-weight:400;color:#1B3A6B;">Cedar Creek, NC</div><span class="badge badge-stabilized">Stabilized</span></div>
+              <div style="font-family:'Barlow Condensed',sans-serif;font-size:9px;color:#AAA;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:8px;">201 Units</div>
+              <p style="font-size:11px;color:#5A5A5A;line-height:1.55;">201-unit conversion near Fort Liberty, the largest U.S. military base. Indoor pool and 15,000 SF of commercial space.</p>
             </div>
           </div>
 
@@ -408,113 +430,73 @@ a:hover { color: inherit; }
             </div>
           </div>
 
-          <!-- Fayetteville I NC (Bordeaux) -->
-          <div class="prop-card acc-refinanced prop-item" data-status="refinanced lease-up" onclick="openProperty('bordeaux')" style="cursor:pointer;">
-            <div style="height:130px;overflow:hidden;"><img alt="Bordeaux property" src="logos/bordeaux.jpg" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
-            <div style="padding:12px 14px 14px;">
-              <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;"><div style="font-family:'Libre Baskerville',serif;font-size:15px;font-weight:400;color:#1B3A6B;">Bordeaux, NC</div><div style="display:flex;gap:4px;"><span class="badge badge-lease-up">Lease-Up</span><span class="badge badge-refinanced">Refinanced</span></div></div>
-              <div style="font-family:'Barlow Condensed',sans-serif;font-size:9px;color:#AAA;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:8px;">255 Units</div>
-              <p style="font-size:11px;color:#5A5A5A;line-height:1.55;">Former 298-room Ramada Plaza converted into 255 apartments near Fort Liberty, the largest U.S. military base. Pool, clubhouse, and onsite restaurant.</p>
-            </div>
-          </div>
-
-          <!-- Cedar Creek NC -->
-          <div class="prop-card acc-refinanced prop-item" data-status="refinanced lease-up" onclick="openProperty('cedarcreek')" style="cursor:pointer;">
-            <div style="height:130px;overflow:hidden;"><img alt="Cedar Creek property" src="logos/cedarcreek.jpg" style="width:100%;height:100%;object-fit:cover;display:block;object-position:center bottom;"></div>
-            <div style="padding:12px 14px 14px;">
-              <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;"><div style="font-family:'Libre Baskerville',serif;font-size:14px;font-weight:400;color:#1B3A6B;">Cedar Creek, NC</div><div style="display:flex;gap:4px;"><span class="badge badge-lease-up">Lease-Up</span><span class="badge badge-refinanced">Refinanced</span></div></div>
-              <div style="font-family:'Barlow Condensed',sans-serif;font-size:9px;color:#AAA;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:8px;">201 Units</div>
-              <p style="font-size:11px;color:#5A5A5A;line-height:1.55;">201-unit conversion near Fort Liberty, the largest U.S. military base. Indoor pool and 15,000 SF of commercial space.</p>
-            </div>
-          </div>
-
-          <!-- Erie PA -->
-          <div class="prop-card acc-lease-up prop-item" data-status="lease-up" onclick="openProperty('erie')" style="cursor:pointer;">
-            <div style="height:130px;overflow:hidden;"><img alt="Erie property" src="logos/erie.jpg" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
-            <div style="padding:12px 14px 14px;">
-              <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;"><div style="font-family:'Libre Baskerville',serif;font-size:15px;font-weight:400;color:#1B3A6B;">Erie, PA</div><span class="badge badge-lease-up">Lease-Up</span></div>
-              <div style="font-family:'Barlow Condensed',sans-serif;font-size:9px;color:#AAA;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:8px;">197 Units</div>
-              <p style="font-size:11px;color:#5A5A5A;line-height:1.55;">Former Avalon Hotel converted into 197 apartments in downtown Erie. Adjacent to Gannon University, 12,000 SF leased to UPMC.</p>
-            </div>
-          </div>
-
-          <!-- San Antonio TX (lease-up) -->
-          <div class="prop-card acc-lease-up prop-item" data-status="lease-up" onclick="openProperty('sanantonio_n')" style="cursor:pointer;">
+          <!-- San Antonio TX (Valor Hill) -->
+          <div class="prop-card acc-stabilized prop-item" data-status="stabilized" onclick="openProperty('sanantonio_n')" style="cursor:pointer;">
             <div style="height:130px;overflow:hidden;"><img alt="San Antonio property" src="logos/sanantonio.webp" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
             <div style="padding:12px 14px 14px;">
-              <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;"><div style="font-family:'Libre Baskerville',serif;font-size:15px;font-weight:400;color:#1B3A6B;">Valor Hill, TX</div><span class="badge badge-lease-up">Lease-Up</span></div>
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;"><div style="font-family:'Libre Baskerville',serif;font-size:15px;font-weight:400;color:#1B3A6B;">Valor Hill, TX</div><span class="badge badge-stabilized">Stabilized</span></div>
               <div style="font-family:'Barlow Condensed',sans-serif;font-size:9px;color:#AAA;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:8px;">118 Units</div>
-              <p style="font-size:11px;color:#5A5A5A;line-height:1.55;">118-unit veteran-focused workforce community in San Antonio. Partnered with SAMMinistries and HUD-VASH for supportive housing.</p>
+              <p style="font-size:11px;color:#5A5A5A;line-height:1.55;">118-unit veteran-focused workforce community in San Antonio.</p>
             </div>
           </div>
 
-          <!-- El Paso TX -->
-          <div class="prop-card acc-sold prop-item" data-status="sold" onclick="openProperty('elpaso')" style="cursor:pointer;">
-            <div style="height:130px;overflow:hidden;"><img alt="El Paso property" src="logos/elpaso.jpg" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
+          <!-- Baltimore MD -->
+          <div class="prop-card acc-lease-up prop-item" data-status="lease-up" onclick="openProperty('baltimore')" style="cursor:pointer;">
+            <div style="height:130px;overflow:hidden;"><img alt="Baltimore property" src="logos/baltimore.jpg" style="width:100%;height:100%;object-fit:cover;display:block;object-position:center bottom;"></div>
             <div style="padding:12px 14px 14px;">
-              <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;"><div style="font-family:'Libre Baskerville',serif;font-size:15px;font-weight:400;color:#1B3A6B;">El Paso, TX</div><span class="badge badge-sold">Sold</span></div>
-              <div style="font-family:'Barlow Condensed',sans-serif;font-size:9px;color:#AAA;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:8px;">142 Units</div>
-              <p style="font-size:11px;color:#5A5A5A;line-height:1.55;">Former 142-unit senior housing community converted and sold to El Paso Housing Authority within 6 months. 1.35x net multiple to LP investors.</p>
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;"><div style="font-family:'Libre Baskerville',serif;font-size:15px;font-weight:400;color:#1B3A6B;">Baltimore, MD</div><span class="badge badge-lease-up">Lease-Up</span></div>
+              <div style="font-family:'Barlow Condensed',sans-serif;font-size:9px;color:#AAA;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:8px;">302 Units</div>
+              <p style="font-size:11px;color:#5A5A5A;line-height:1.55;">Largest asset in the portfolio. Inner Harbor area workforce demand.</p>
             </div>
           </div>
 
           <!-- Silver Spring MD -->
-          <div class="prop-card acc-development prop-item" data-status="development" onclick="openProperty('silverspring')" style="cursor:pointer;">
+          <div class="prop-card acc-lease-up prop-item" data-status="lease-up" onclick="openProperty('silverspring')" style="cursor:pointer;">
             <div style="height:130px;overflow:hidden;"><img alt="Silver Spring property" src="logos/silverspring.jpg" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
             <div style="padding:12px 14px 14px;">
-              <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;"><div style="font-family:'Libre Baskerville',serif;font-size:15px;font-weight:400;color:#1B3A6B;">Silver Spring, MD</div><span class="badge badge-development">In Development</span></div>
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;"><div style="font-family:'Libre Baskerville',serif;font-size:15px;font-weight:400;color:#1B3A6B;">Silver Spring, MD</div><span class="badge badge-lease-up">Lease-Up</span></div>
               <div style="font-family:'Barlow Condensed',sans-serif;font-size:9px;color:#AAA;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:8px;">227 Units</div>
               <p style="font-size:11px;color:#5A5A5A;line-height:1.55;">Former DoubleTree hotel conversion minutes from D.C. Adjacent to Silver Spring Metro, Children's National Hospital, and federal agency campuses.</p>
             </div>
           </div>
 
-          <!-- Baltimore MD -->
-          <div class="prop-card acc-development prop-item" data-status="development lease-up" onclick="openProperty('baltimore')" style="cursor:pointer;">
-            <div style="height:130px;overflow:hidden;"><img alt="Baltimore property" src="logos/baltimore.jpg" style="width:100%;height:100%;object-fit:cover;display:block;object-position:center bottom;"></div>
-            <div style="padding:12px 14px 14px;">
-              <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;"><div style="font-family:'Libre Baskerville',serif;font-size:15px;font-weight:400;color:#1B3A6B;">Baltimore, MD</div><div style="display:flex;gap:4px;"><span class="badge badge-development">In Development</span><span class="badge badge-lease-up">Lease-Up</span></div></div>
-              <div style="font-family:'Barlow Condensed',sans-serif;font-size:9px;color:#AAA;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:8px;">302 Units</div>
-              <p style="font-size:11px;color:#5A5A5A;line-height:1.55;">Largest asset in the portfolio. Inner Harbor area workforce demand. Active conversion phase.</p>
-            </div>
-          </div>
-
           <!-- Columbia SC -->
-          <div class="prop-card acc-development prop-item" data-status="development lease-up" onclick="openProperty('columbia')" style="cursor:pointer;">
+          <div class="prop-card acc-lease-up prop-item" data-status="lease-up" onclick="openProperty('columbia')" style="cursor:pointer;">
             <div style="height:130px;overflow:hidden;"><img alt="Columbia property" src="logos/columbia.jpg" style="width:100%;height:100%;object-fit:cover;display:block;object-position:center bottom;"></div>
             <div style="padding:12px 14px 14px;">
-              <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;"><div style="font-family:'Libre Baskerville',serif;font-size:15px;font-weight:400;color:#1B3A6B;">Columbia, SC</div><div style="display:flex;gap:4px;"><span class="badge badge-development">In Development</span><span class="badge badge-lease-up">Lease-Up</span></div></div>
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;"><div style="font-family:'Libre Baskerville',serif;font-size:15px;font-weight:400;color:#1B3A6B;">Columbia, SC</div><span class="badge badge-lease-up">Lease-Up</span></div>
               <div style="font-family:'Barlow Condensed',sans-serif;font-size:9px;color:#AAA;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:8px;">146 Units</div>
               <p style="font-size:11px;color:#5A5A5A;line-height:1.55;">17-story senior housing high-rise conversion in downtown Columbia. Adjacent to the BullStreet District and one mile from USC.</p>
             </div>
           </div>
 
           <!-- Dallas I TX (The Nora) -->
-          <div class="prop-card acc-development prop-item" data-status="development" onclick="openProperty('dallas_nora')" style="cursor:pointer;">
+          <div class="prop-card acc-lease-up prop-item" data-status="lease-up" onclick="openProperty('dallas_nora')" style="cursor:pointer;">
             <div style="height:130px;overflow:hidden;"><img alt="Dallas property" src="logos/dallas.png" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
             <div style="padding:12px 14px 14px;">
-              <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;"><div style="font-family:'Libre Baskerville',serif;font-size:15px;font-weight:400;color:#1B3A6B;">N Stemmons Fwy, Dallas, TX</div><span class="badge badge-development">In Development</span></div>
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;"><div style="font-family:'Libre Baskerville',serif;font-size:15px;font-weight:400;color:#1B3A6B;">N Stemmons Fwy, Dallas, TX</div><span class="badge badge-lease-up">Lease-Up</span></div>
               <div style="font-family:'Barlow Condensed',sans-serif;font-size:9px;color:#AAA;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:8px;">142 Units</div>
               <p style="font-size:11px;color:#5A5A5A;line-height:1.55;">Former Sonesta ES Suites conversion in Dallas's Medical District, off I-35E. Adjacent to Clements University Hospital, Parkland Health, and Children's Medical Center.</p>
             </div>
           </div>
 
           <!-- Dallas II TX (The Otis) -->
-          <div class="prop-card acc-development prop-item" data-status="development" onclick="openProperty('dallas_otis')" style="cursor:pointer;">
+          <div class="prop-card acc-lease-up prop-item" data-status="lease-up" onclick="openProperty('dallas_otis')" style="cursor:pointer;">
             <div style="height:130px;overflow:hidden;"><img alt="Dallas Expressway property" src="logos/dallas2.png" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
             <div style="padding:12px 14px 14px;">
-              <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;"><div style="font-family:'Libre Baskerville',serif;font-size:15px;font-weight:400;color:#1B3A6B;">N Central Expressway, Dallas, TX</div><span class="badge badge-development">In Development</span></div>
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;"><div style="font-family:'Libre Baskerville',serif;font-size:15px;font-weight:400;color:#1B3A6B;">N Central Expressway, Dallas, TX</div><span class="badge badge-lease-up">Lease-Up</span></div>
               <div style="font-family:'Barlow Condensed',sans-serif;font-size:9px;color:#AAA;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:8px;">103 Units</div>
               <p style="font-size:11px;color:#5A5A5A;line-height:1.55;">Former Sonesta ES Suites conversion on North Central Expressway. Near Medical City, UT Dallas, SMU, and Texas Instruments headquarters.</p>
             </div>
           </div>
 
-          <!-- San Antonio TX (development) -->
-          <div class="prop-card acc-development prop-item" data-status="development" onclick="openProperty('sanantonio_s')" style="cursor:pointer;">
+          <!-- San Antonio TX (operating hotel) -->
+          <div class="prop-card acc-hotel prop-item" data-status="hotel" onclick="openProperty('sanantonio_s')" style="cursor:pointer;">
             <div style="height:130px;overflow:hidden;"><img alt="San Antonio South property" src="logos/sanantonio-south.jpg" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
             <div style="padding:12px 14px 14px;">
-              <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;"><div style="font-family:'Libre Baskerville',serif;font-size:15px;font-weight:400;color:#1B3A6B;">San Antonio South, TX</div><span class="badge badge-development">In Development</span></div>
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;"><div style="font-family:'Libre Baskerville',serif;font-size:15px;font-weight:400;color:#1B3A6B;">San Antonio South, TX</div><span class="badge badge-hotel">Operating Hotel</span></div>
               <div style="font-family:'Barlow Condensed',sans-serif;font-size:9px;color:#AAA;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:8px;">220 Units</div>
-              <p style="font-size:11px;color:#5A5A5A;line-height:1.55;">13-story former Sonesta ES Suites conversion in downtown San Antonio. Steps from the River Walk and the proposed $3.5B Project Marvel arena district.</p>
+              <p style="font-size:11px;color:#5A5A5A;line-height:1.55;">13-story extended-stay hotel in downtown San Antonio, currently operated as a hotel. Steps from the River Walk and the proposed $3.5B Project Marvel arena district.</p>
             </div>
           </div>
 
@@ -533,8 +515,8 @@ a:hover { color: inherit; }
             <div style="height:130px;overflow:hidden;"><img alt="Norfolk property" src="logos/norfolk.jpg" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
             <div style="padding:12px 14px 14px;">
               <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;"><div style="font-family:'Libre Baskerville',serif;font-size:15px;font-weight:400;color:#1B3A6B;">Norfolk, VA</div><span class="badge badge-development">In Development</span></div>
-              <div style="font-family:'Barlow Condensed',sans-serif;font-size:9px;color:#AAA;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:8px;">160 Units</div>
-              <p style="font-size:11px;color:#5A5A5A;line-height:1.55;">Former Days Inn by Wyndham at Military Circle converting into 160 studio apartments. Supply-constrained submarket anchored by Naval Station Norfolk, regional medical centers, and area universities.</p>
+              <div style="font-family:'Barlow Condensed',sans-serif;font-size:9px;color:#AAA;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:8px;">165 Units</div>
+              <p style="font-size:11px;color:#5A5A5A;line-height:1.55;">Former Days Inn by Wyndham at Military Circle converting into 165 studio apartments. Supply-constrained submarket anchored by Naval Station Norfolk, regional medical centers, and area universities.</p>
             </div>
           </div>
 
@@ -545,6 +527,26 @@ a:hover { color: inherit; }
               <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;"><div style="font-family:'Libre Baskerville',serif;font-size:15px;font-weight:400;color:#1B3A6B;">Tucson, AZ</div><span class="badge badge-development">In Development</span></div>
               <div style="font-family:'Barlow Condensed',sans-serif;font-size:9px;color:#AAA;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:8px;">100 Units</div>
               <p style="font-size:11px;color:#5A5A5A;line-height:1.55;">A 100-unit adaptive-reuse conversion in Tucson delivering studio and one-bedroom workforce apartments. Currently in active conversion.</p>
+            </div>
+          </div>
+
+          <!-- Rome GA -->
+          <div class="prop-card acc-development prop-item" data-status="development" onclick="openProperty('rome')" style="cursor:pointer;">
+            <div style="height:130px;overflow:hidden;"><img alt="Rome property" src="logos/rome.jpg" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
+            <div style="padding:12px 14px 14px;">
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;"><div style="font-family:'Libre Baskerville',serif;font-size:15px;font-weight:400;color:#1B3A6B;">Rome, GA</div><span class="badge badge-development">In Development</span></div>
+              <div style="font-family:'Barlow Condensed',sans-serif;font-size:9px;color:#AAA;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:8px;">201 Units</div>
+              <p style="font-size:11px;color:#5A5A5A;line-height:1.55;">201 studio apartments in Rome, Georgia, in a community already converted to workforce housing. Near two regional hospitals. Renovation and in-unit upgrades underway.</p>
+            </div>
+          </div>
+
+          <!-- El Paso TX -->
+          <div class="prop-card acc-sold prop-item" data-status="sold" onclick="openProperty('elpaso')" style="cursor:pointer;">
+            <div style="height:130px;overflow:hidden;"><img alt="El Paso property" src="logos/elpaso.jpg" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
+            <div style="padding:12px 14px 14px;">
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;"><div style="font-family:'Libre Baskerville',serif;font-size:15px;font-weight:400;color:#1B3A6B;">El Paso, TX</div><span class="badge badge-sold">Sold</span></div>
+              <div style="font-family:'Barlow Condensed',sans-serif;font-size:9px;color:#AAA;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:8px;">142 Units</div>
+              <p style="font-size:11px;color:#5A5A5A;line-height:1.55;">Former 142-unit senior housing community converted and sold to El Paso Housing Authority within 6 months. 1.35x net multiple to LP investors.</p>
             </div>
           </div>
 
@@ -596,12 +598,12 @@ function setFilter(status, btn) {
     } else { item.classList.add('hidden'); }
   });
   const labels = {
-    all: '20 completed · 4 pipeline',
-    refinanced: visible + ' refinanced assets',
+    all: visible + ' properties',
     stabilized: visible + ' stabilized assets',
     'lease-up': visible + ' assets in lease-up',
     development: visible + ' assets in development',
-    contract: visible + ' assets under contract'
+    hotel: visible + ' operating hotel',
+    sold: visible + ' sold'
   };
   document.getElementById('count-label').textContent = labels[status] || visible + ' properties';
 }
@@ -610,7 +612,7 @@ function setFilter(status, btn) {
 const properties = {
   groton: {
     name: 'Groton, CT', location: 'Groton, Connecticut', units: '112 Units',
-    status: ['stabilized','refinanced'], statusLabel: ['Stabilized','Refinanced'],
+    status: 'stabilized', statusLabel: 'Stabilized',
     img: 'logos/groton-interior.jpg',
     imgs: [
       'portfolio-photos/groton/09.jpg',
@@ -629,7 +631,7 @@ const properties = {
   },
   warwick: {
     name: 'Warwick, RI', location: 'Warwick, Rhode Island', units: '190 Units',
-    status: ['stabilized','refinanced'], statusLabel: ['Stabilized','Refinanced'],
+    status: 'stabilized', statusLabel: 'Stabilized',
     img: 'logos/bordeaux-interior.jpg',
     imgs: ['portfolio-photos/warwick/03.jpg','portfolio-photos/warwick/01.jpg','portfolio-photos/warwick/06.jpg','portfolio-photos/warwick/05.jpg','portfolio-photos/warwick/02.jpg','portfolio-photos/warwick/07.jpg','portfolio-photos/warwick/04.jpg'],
     desc: 'A former 207-room Sheraton converted into 163 studios and 27 one-bedroom apartments. Adjacent to T.F. Green International Airport in one of the lowest vacancy markets in the U.S. Features an indoor pool, clubhouse, co-working space, fitness center, and onsite restaurant.',
@@ -639,7 +641,7 @@ const properties = {
   },
   detroit: {
     name: 'Detroit, MI', location: 'Detroit, Michigan', units: '128 Units',
-    status: ['stabilized','refinanced'], statusLabel: ['Stabilized','Refinanced'],
+    status: 'stabilized', statusLabel: 'Stabilized',
     img: 'logos/detroit.jpg',
     imgs: ['portfolio-photos/detroit/21.jpg','portfolio-photos/detroit/13.jpg','portfolio-photos/detroit/15.jpg','portfolio-photos/detroit/16.jpg','portfolio-photos/detroit/22.jpg','portfolio-photos/detroit/08.jpg','portfolio-photos/detroit/02.jpg','portfolio-photos/detroit/04.jpg'],
     desc: 'A 128-unit loft-style community offering oversized studios, one-bedrooms, and two-bedroom duplexes. Located 5 minutes from Ford World HQ and 1.5 miles from University of Michigan–Dearborn. Features an outdoor pool, clubhouse, fitness center, and sports court.',
@@ -669,7 +671,7 @@ const properties = {
   },
   bordeaux: {
     name: 'Bordeaux, NC', location: 'Fayetteville, North Carolina', units: '255 Units',
-    status: 'refinanced', statusLabel: 'Refinanced',
+    status: 'stabilized', statusLabel: 'Stabilized',
     img: 'logos/bordeaux.jpg',
     imgs: ['portfolio-photos/bordeaux/04.jpg','portfolio-photos/bordeaux/03.jpg','portfolio-photos/bordeaux/08.jpg','portfolio-photos/bordeaux/10.jpg','portfolio-photos/bordeaux/07.jpg','portfolio-photos/bordeaux/02.jpg','portfolio-photos/bordeaux/05.jpg','portfolio-photos/bordeaux/13.jpg'],
     desc: 'A former 298-room Ramada Plaza converted into 210 studios and 45 one-bedrooms. Located 15 minutes from Fort Liberty, the largest U.S. military base, and walking distance from Cape Fear Medical Center (7,000 employees). Features a pool, clubhouse, fitness center, co-working space, and onsite restaurant.',
@@ -679,7 +681,7 @@ const properties = {
   },
   cedarcreek: {
     name: 'Cedar Creek, NC', location: 'Fayetteville, North Carolina', units: '201 Units',
-    status: 'refinanced', statusLabel: 'Refinanced',
+    status: 'stabilized', statusLabel: 'Stabilized',
     img: 'logos/cedarcreek.jpg',
     imgs: ['portfolio-photos/cedarcreek/21.jpg','portfolio-photos/cedarcreek/25.jpg','portfolio-photos/cedarcreek/23.jpg','portfolio-photos/cedarcreek/20.jpg','portfolio-photos/cedarcreek/07.jpg','portfolio-photos/cedarcreek/10.jpg','portfolio-photos/cedarcreek/13.jpg','portfolio-photos/cedarcreek/14.jpg'],
     desc: 'A 201-unit conversion near Fort Liberty, the largest U.S. military base, and Cape Fear Medical Center. Features an indoor pool and 15,000 SF of commercial space.',
@@ -687,22 +689,12 @@ const properties = {
     market: 'Cumberland County, NC',
     mapQ: 'Fayetteville,+North+Carolina'
   },
-  erie: {
-    name: 'Erie, PA', location: 'Erie, Pennsylvania', units: '197 Units',
-    status: 'lease-up', statusLabel: 'Lease-Up',
-    img: 'logos/erie.jpg',
-    imgs: ['portfolio-photos/erie/06.jpg','portfolio-photos/erie/01.jpg','portfolio-photos/erie/05.jpg','portfolio-photos/erie/04.jpg','portfolio-photos/erie/07.jpg','portfolio-photos/erie/09.jpg','portfolio-photos/erie/10.jpg'],
-    desc: 'A former eight-story Avalon Hotel converted into 184 studios and 13 one-bedrooms in downtown Erie. Adjacent to Gannon University, one block from Erie Insurance Arena, and 10 minutes from LECOM, the nation\'s largest medical college. 12,000 SF ground-floor retail leased to UPMC for medical offices.',
-    highlights: ['Acquired April 2024 via tax-exempt municipal bond financing', 'Completed Q2 2025', 'Partnership with Community Finance Corporation (not-for-profit)', 'Enterprise Zone and Opportunity Zone'],
-    market: 'Erie County, PA',
-    mapQ: 'Erie,+Pennsylvania'
-  },
   sanantonio_n: {
     name: 'Valor Hill, TX', location: 'San Antonio, Texas', units: '118 Units',
-    status: 'lease-up', statusLabel: 'Lease-Up',
+    status: 'stabilized', statusLabel: 'Stabilized',
     img: 'logos/sanantonio.webp',
     desc: 'A 118-unit veteran-focused workforce community in San Antonio featuring a main building and cottages. Amenities include a clubhouse, fitness center, community garden, and 66 new parking spaces.',
-    highlights: ['24 units leased to SAMMinistries (nonprofit)', '20 HUD-VASH project-based vouchers', 'Onsite VA and Endeavors offices for supportive services'],
+    highlights: ['Main building and cottages', 'Clubhouse, fitness center, and community garden', '66 new parking spaces'],
     market: 'Bexar County, TX',
     mapQ: 'San+Antonio,+Texas'
   },
@@ -717,26 +709,26 @@ const properties = {
   },
   silverspring: {
     name: 'Silver Spring, MD', location: 'Silver Spring, Maryland', units: '227 Units',
-    status: 'development', statusLabel: 'In Development',
+    status: 'lease-up', statusLabel: 'Lease-Up',
     img: 'logos/silverspring.jpg',
     imgs: ['portfolio-photos/silverspring/01.jpg','portfolio-photos/silverspring/02.jpg','portfolio-photos/silverspring/03.jpg','portfolio-photos/silverspring/04.jpg'],
     desc: 'A 227-unit conversion of a former DoubleTree hotel in Silver Spring, Maryland, minutes from Washington D.C. Located in Montgomery County\'s strongest workforce corridor, adjacent to the Silver Spring Metro station, Children\'s National Hospital, and major federal agency campuses.',
-    highlights: ['Acquired June 2025', 'Opportunity Zone designation', 'Entitlements secured; conversion underway'],
+    highlights: ['Acquired June 2025', 'Opportunity Zone designation', 'Pre-leasing underway'],
     market: 'Montgomery County, MD',
     mapQ: 'Silver+Spring,+Maryland'
   },
   baltimore: {
     name: 'Baltimore, MD', location: 'Baltimore, Maryland', units: '302 Units',
-    status: 'development', statusLabel: 'In Development',
+    status: 'lease-up', statusLabel: 'Lease-Up',
     img: 'logos/baltimore.jpg',
-    desc: 'The largest asset in the SafeHarbor portfolio at 302 units. A landmark hotel-to-multifamily conversion in Baltimore\'s Inner Harbor district, serving the healthcare, government, and port-economy workforce. Active conversion phase.',
+    desc: 'The largest asset in the SafeHarbor portfolio at 302 units. A landmark hotel-to-multifamily conversion in Baltimore\'s Inner Harbor district, serving the healthcare, government, and port-economy workforce.',
     highlights: ['Largest asset in the portfolio — 302 units', 'Inner Harbor area workforce demand', 'Healthcare, government, and port-economy base'],
     market: 'Baltimore City, MD',
     mapQ: 'Baltimore,+Maryland'
   },
   columbia: {
     name: 'Columbia, SC', location: 'Columbia, South Carolina', units: '146 Units',
-    status: 'development', statusLabel: 'In Development',
+    status: 'lease-up', statusLabel: 'Lease-Up',
     img: 'logos/columbia.jpg',
     imgs: ['portfolio-photos/columbia/03.jpg','portfolio-photos/columbia/04.jpg','portfolio-photos/columbia/05.jpg'],
     desc: 'A 146-unit conversion of a 17-story former senior housing high-rise in downtown Columbia, South Carolina. Located in the University Hill neighborhood, adjacent to the BullStreet District — a $1B+ mixed-use development — and one mile from the University of South Carolina\'s main campus. Near Fort Jackson, the largest Army basic training facility in the U.S.',
@@ -746,7 +738,7 @@ const properties = {
   },
   dallas_nora: {
     name: 'N Stemmons Fwy, Dallas, TX', location: 'Dallas, Texas', units: '142 Units',
-    status: 'development', statusLabel: 'In Development',
+    status: 'lease-up', statusLabel: 'Lease-Up',
     img: 'logos/dallas.png',
     imgs: ['portfolio-photos/dallas_nora/01.jpg','portfolio-photos/dallas_nora/02.jpg','portfolio-photos/dallas_nora/03.jpg','portfolio-photos/dallas_nora/04.jpg','portfolio-photos/dallas_nora/05.jpg','portfolio-photos/dallas_nora/07.jpg'],
     desc: 'A 142-unit conversion of a 3-story former Sonesta ES Suites in Dallas\'s Medical District, one of the largest healthcare and research hubs in the country. Adjacent to Clements University Hospital, Parkland Health, and Children\'s Medical Center Dallas — together offering 1,800+ beds and serving 4.5M+ patients annually. Located directly off I-35E, minutes from Love Field Airport, Dallas Market Center, and the Design District. Amenities include a fitness center, outdoor pool, basketball court, and coworking space.',
@@ -756,7 +748,7 @@ const properties = {
   },
   dallas_otis: {
     name: 'N Central Expressway, Dallas, TX', location: 'Dallas, Texas', units: '103 Units',
-    status: 'development', statusLabel: 'In Development',
+    status: 'lease-up', statusLabel: 'Lease-Up',
     img: 'logos/dallas2.png',
     imgs: ['portfolio-photos/dallas_otis/01.jpg','portfolio-photos/dallas_otis/02.jpg','portfolio-photos/dallas_otis/03.jpg','portfolio-photos/dallas_otis/04.jpg','portfolio-photos/dallas_otis/05.jpg','portfolio-photos/dallas_otis/06.jpg'],
     desc: 'A 103-unit conversion of a former Sonesta ES Suites on North Central Expressway in North Dallas. Located near Medical City, UT Dallas, Southern Methodist University, and the Texas Instruments headquarters campus. Adjacent to NorthPark Center and the Shops at Park Lane in one of Dallas\'s strongest employment corridors.',
@@ -766,9 +758,9 @@ const properties = {
   },
   sanantonio_s: {
     name: 'San Antonio South, TX', location: 'San Antonio, Texas', units: '220 Units',
-    status: 'development', statusLabel: 'In Development',
+    status: 'hotel', statusLabel: 'Operating Hotel',
     img: 'logos/sanantonio-south.jpg',
-    desc: '220-unit, 13-story conversion of a former extended-stay in the heart of downtown San Antonio — the 7th most populous city in the U.S. Proximate to major employers, the Shops at Rivercenter, the San Antonio River Walk, and the proposed $3.5 billion Project Marvel development (new Spurs stadium).',
+    desc: '220-unit, 13-story extended-stay hotel in the heart of downtown San Antonio — the 7th most populous city in the U.S. Proximate to major employers, the Shops at Rivercenter, the San Antonio River Walk, and the proposed $3.5 billion Project Marvel development (new Spurs stadium). Currently operated as a hotel; conversion to apartments remains an option.',
     highlights: ['Acquired December 2025', 'Residential use is permitted under the existing zoning designation', '100% property tax abatement via San Antonio Housing Trust PFC'],
     market: 'Bexar County, TX',
     mapQ: 'San+Antonio,+Texas'
@@ -783,10 +775,10 @@ const properties = {
     mapQ: 'Arlington,+Virginia'
   },
   norfolk: {
-    name: 'Norfolk, VA', location: 'Norfolk, Virginia', units: '160 Units',
+    name: 'Norfolk, VA', location: 'Norfolk, Virginia', units: '165 Units',
     status: 'development', statusLabel: 'In Development',
     img: 'logos/norfolk.jpg',
-    desc: 'A conversion of the five-story Days Inn by Wyndham at Norfolk Military Circle into 160 studio apartments, delivered at roughly $79K per unit — a meaningful discount to replacement cost. Located in a supply-constrained submarket anchored by Naval Station Norfolk, regional medical centers, and area universities across the Hampton Roads region.',
+    desc: 'A conversion of the five-story Days Inn by Wyndham at Norfolk Military Circle into 165 studio apartments, delivered at roughly $81K per unit — a meaningful discount to replacement cost. Located in a supply-constrained submarket anchored by Naval Station Norfolk, regional medical centers, and area universities across the Hampton Roads region.',
     highlights: ['Acquired July 2026', 'Norfolk tax abatement for substantial rehabilitation', '12-month conversion timeline'],
     market: 'Norfolk, VA — Hampton Roads',
     mapQ: 'Norfolk,+Virginia'
@@ -799,16 +791,26 @@ const properties = {
     highlights: ['Acquired November 2025', '50 studios and 50 one-bedrooms', 'Conversion underway'],
     market: 'Pima County, AZ',
     mapQ: 'Tucson,+Arizona'
+  },
+  rome: {
+    name: 'Rome, GA', location: 'Rome, Georgia', units: '201 Units',
+    status: 'development', statusLabel: 'In Development',
+    img: 'logos/rome.jpg',
+    imgs: ['portfolio-photos/rome/01.jpg','portfolio-photos/rome/02.jpg'],
+    desc: 'A 201-unit studio community in Rome, Georgia, already converted to workforce housing. Demand is anchored by two regional hospitals and a major EV battery plant 15 minutes away. Renovation and in-unit upgrades are underway.',
+    highlights: ['201 studio apartments', 'Already converted to workforce housing', 'Renovation and in-unit upgrades underway'],
+    market: 'Floyd County, GA',
+    mapQ: 'Rome,+Georgia'
   }
 };
 
 const statusColors = {
   refinanced: '#4CAF82', stabilized: '#F2C849',
-  'lease-up': '#E07A3A', development: '#6B9FD4', contract: 'rgba(150,150,170,0.5)', sold: '#9E9EA8'
+  'lease-up': '#E07A3A', development: '#6B9FD4', contract: 'rgba(150,150,170,0.5)', sold: '#9E9EA8', hotel: '#1B3A6B'
 };
 const badgeClass = {
   refinanced: 'badge-refinanced', stabilized: 'badge-stabilized',
-  'lease-up': 'badge-lease-up', development: 'badge-development', contract: 'badge-contract', sold: 'badge-sold'
+  'lease-up': 'badge-lease-up', development: 'badge-development', contract: 'badge-contract', sold: 'badge-sold', hotel: 'badge-hotel'
 };
 
 // ── carousel ──
